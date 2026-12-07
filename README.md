@@ -25,11 +25,9 @@ Open `index.html` in any browser. On a phone, copy the file to the phone and ope
 
 | | |
 |---|---|
-| ![Empty state](screenshots/empty-state.jpg) | ![QR code for a GitHub link](screenshots/qr-github-link.png) |
+| ![Empty state](screenshots/empty-state.png) | ![QR code for a GitHub link](screenshots/qr-github-link.png) |
 | Empty state | A QR code for https://github.com/Amgad-sabry1 |
 
-![QR code on a transparent background](screenshots/red-qr-transparent.jpg)
-
-![App icon](screenshots/app-icon.jpg)
+![QR code on a transparent background](screenshots/red-qr-transparent.png)
 
 Develop by  Amgad Sabry
