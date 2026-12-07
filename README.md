@@ -21,15 +21,4 @@ Type or paste a link, and the QR code is drawn as you type. Pick a colour, a sha
 
 Open `index.html` in any browser. On a phone, copy the file to the phone and open it from a file manager, or put it on any web host and open that page.
 
-## Screenshots
-
-| | |
-|---|---|
-| ![Empty state](screenshots/empty-state.jpg) | ![QR code for a GitHub link](screenshots/qr-github-link.png) |
-| Empty state | A QR code for https://github.com/Amgad-sabry1 |
-
-![QR code on a transparent background](screenshots/red-qr-transparent.jpg)
-
-![App icon](screenshots/app-icon.jpg)
-
 Develop by  Amgad Sabry
