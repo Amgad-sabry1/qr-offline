@@ -30,4 +30,6 @@ Open `index.html` in any browser. On a phone, copy the file to the phone and ope
 
 ![QR code on a transparent background](screenshots/red-qr-transparent.png)
 
+![App icon](screenshots/app-icon.png)
+
 Develop by  Amgad Sabry
